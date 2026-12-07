@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="az">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f7f3ec">
+<title>huselabs · Onlayn toy dəvətnamələri · Онлайн свадебные приглашения</title>
+<meta name="description" content="Telefonda açılan, musiqili, şəxsi toy dəvətnamələri · Свадебные приглашения-сайты с музыкой и личной ссылкой для каждого гостя.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="huselabs · Onlayn toy dəvətnamələri">
+<meta property="og:description" content="Telefonda açılan, musiqili, şəxsi toy dəvətnamələri · Свадебные приглашения-сайты.">
+<meta property="og:url" content="https://huselabs.az/">
+<meta property="og:image" content="https://huselabs.az/assets/og.jpg">
+<meta property="og:image:width" content="1800">
+<meta property="og:image:height" content="945">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..700;1,400..700&family=Great+Vibes&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=1"><!-- bump ?v= on every change so phones skip their cached copy -->
+<script>
+/* ===== Everything you edit lives here ===== */
+const CONFIG = {
+  // WhatsApp number, digits only with country code, e.g. '994501234567'. Empty = the WhatsApp buttons stay hidden.
+  whatsapp: '',
+  // newest first; img = assets/<slug>.webp
+  invites: [
+    { names: 'Murad & Lalə', url: 'https://huselabs.az/murad-lale/', img: 'murad-lale', langs: 'AZ', tags: ['video'],
+      az: 'Mirvari, ağ sütunlar və mavi çiçəklər. Açılan balıqqulağı videosu ilə.',
+      ru: 'Жемчуг, белые колонны и голубые цветы. Открывается видео с раковиной.' },
+    { names: 'Sənan & Nuray', url: 'https://huselabs.az/senan-nuray/', img: 'senan-nuray', langs: 'AZ · RU', tags: ['music', 'curtain', 'doves'],
+      az: 'Bənövşəyi və gümüş. Pərdələr açılır, ağ göyərçinlər uçur.',
+      ru: 'Лаванда и серебро. Раскрывается занавес, взлетают белые голуби.' },
+    { names: 'Vəli & Aynur · Bakı', url: 'https://huselabs.az/veli-aynur-baku/', img: 'veli-aynur-baku', langs: 'AZ · RU · TR', tags: ['music', 'rsvp'],
+      az: 'Qış simfoniyası: şam işığında ağ tağ, fil sümüyü rənglər.',
+      ru: 'Зимняя симфония: белая арка в свечах, цвет слоновой кости.' },
+    { names: 'Vüsal & Aziza', url: 'https://vusal-aziza.pages.dev/', img: 'vusal-aziza', langs: 'AZ', tags: ['music', 'curtain'],
+      az: 'Bordo məxmər pərdələr və çəhrayı pionlar.',
+      ru: 'Бордовый бархатный занавес и розовые пионы.' },
+    { names: 'Вели & Айнур', url: 'https://huselabs.az/veli-aynur/', img: 'veli-aynur', langs: 'RU', tags: ['music', 'rsvp', 'photos', 'curtain'],
+      az: 'Gecə mavisi, kristal çilçıraqlar və qar dənələri.',
+      ru: 'Тёмно-синий бархат, хрустальные люстры и снег.' },
+  ],
+};
+</script>
+</head>
+<body>
+
+<header class="top">
+  <a class="brand" href="/">huselabs</a>
+  <nav class="lang" aria-label="Dil · Язык">
+    <button type="button" data-lang="az">AZ</button>
+    <button type="button" data-lang="ru">RU</button>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <p class="kicker" data-t="kicker"></p>
+    <h1 data-t="title"></h1>
+    <p class="lead" data-t="lead"></p>
+    <div class="actions">
+      <a class="btn" href="#work" data-t="seeWork"></a>
+      <a class="btn ghost" data-wa data-t="write"></a>
+    </div>
+    <div class="fan" aria-hidden="true">
+      <img src="/assets/senan-nuray.webp" alt="">
+      <img src="/assets/veli-aynur.webp" alt="">
+      <img src="/assets/murad-lale.webp" alt="">
+    </div>
+  </section>
+
+  <section id="work" class="block">
+    <h2 data-t="workTitle"></h2>
+    <p class="sub" data-t="workSub"></p>
+    <ul class="grid" id="grid"></ul>
+  </section>
+
+  <section class="block">
+    <h2 data-t="inTitle"></h2>
+    <ul class="features" id="features"></ul>
+  </section>
+
+  <section class="block">
+    <h2 data-t="howTitle"></h2>
+    <ol class="steps" id="steps"></ol>
+  </section>
+
+  <section class="block contact" data-wa-block>
+    <h2 data-t="contactTitle"></h2>
+    <p class="sub" data-t="contactSub"></p>
+    <a class="btn wa" data-wa><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.5-.3Z"/></svg><span data-t="write"></span></a>
+  </section>
+</main>
+
+<footer class="foot">© <span id="year"></span> huselabs · Bakı</footer>
+
+<script src="/script.js?v=1"></script>
+</body>
+</html>

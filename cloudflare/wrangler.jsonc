@@ -1,0 +1,9 @@
+// The catalogue at huselabs.az/. Deploy: sh cloudflare/deploy.sh
+// Takes every path on the domain; each invitation's own route (huselabs.az/<slug>*) is more specific, so it still wins.
+{
+  "name": "huselabs",
+  "compatibility_date": "2026-12-03",
+  "assets": { "directory": "./site", "html_handling": "auto-trailing-slash", "not_found_handling": "404-page" },
+  "routes": [{ "pattern": "huselabs.az/*", "zone_name": "huselabs.az" }],
+  "workers_dev": false
+}
