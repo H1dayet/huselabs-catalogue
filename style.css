@@ -84,11 +84,9 @@ h2 { font: 400 clamp(2.2rem, 7vw, 3.2rem)/1.15 var(--script); text-align: center
 .tags li:first-child { border-color: var(--gold); color: var(--gold); font-weight: 600; letter-spacing: .1em; }
 .more { margin-top: auto; padding-top: 6px; font-size: .78rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--gold); }
 
-/* ---- What's inside / how it works ---- */
-.features { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 230px), 1fr)); gap: 1px; margin-top: 32px; background: var(--line); border: 1px solid var(--line); border-radius: 18px; overflow: hidden; }
-.features li { padding: 22px 20px; background: var(--card); }
-.features h3, .steps h3 { font: 600 1.02rem/1.3 var(--serif); }
-.features p, .steps p { margin-top: 4px; font-size: .92rem; color: var(--muted); }
+/* ---- How it works ---- */
+.steps h3 { font: 600 1.02rem/1.3 var(--serif); }
+.steps p { margin-top: 4px; font-size: .92rem; color: var(--muted); }
 .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 26px; margin-top: 32px; counter-reset: step; }
 .steps li { counter-increment: step; text-align: center; }
 .steps li::before { content: counter(step); display: block; font: 400 2.6rem/1 var(--script); color: var(--gold); margin-bottom: 8px; }

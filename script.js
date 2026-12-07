@@ -8,22 +8,13 @@ const TEXT = {
     workTitle: 'Hazırladığımız dəvətnamələr',
     workSub: 'Hamısı canlıdır: açın, qonağınız necə görəcəksə, siz də elə görün.',
     open: 'Dəvətnaməni aç',
-    inTitle: 'Hər dəvətnamədə',
+    customTitle: 'Tam fərdi',
+    customText: 'Hər dəvətnamə sizin üçün ayrıca hazırlanır. İstədiyiniz hər şeyi əlavə edə bilərik.',
     howTitle: 'Necə işləyir',
     contactTitle: 'Öz dəvətnamənizi istəyirsiniz?',
     contactSub: 'Tarixi, məkanı və sevdiyiniz üslubu yazın, qalanını biz edək.',
     waText: 'Salam! Toy dəvətnaməsi sifariş etmək istəyirəm.',
     tags: { video: 'Video açılış', music: 'Musiqi', curtain: 'Pərdə açılışı', doves: 'Göyərçinlər', rsvp: 'İştirak təsdiqi', photos: 'Foto və video' },
-    features: [
-      ['Şəxsi link', 'Hər qonaq öz adı ilə qarşılanır.'],
-      ['Geri sayım', 'Toya qədər gün, saat, dəqiqə.'],
-      ['Təqvim', 'Toy günü təqvimdə qeyd olunur.'],
-      ['Xəritə', 'Məkan və bir toxunuşla yol.'],
-      ['Proqram', 'Gecənin axışı saat-saat.'],
-      ['Musiqi', 'Sizin mahnınız fonda səslənir.'],
-      ['İştirak təsdiqi', 'Qonaqlar gəlib-gəlməyəcəyini bildirir.'],
-      ['Bir neçə dil', 'Azərbaycan, rus, türk dilində.'],
-    ],
     steps: [
       ['Yazırsınız', 'Tarix, məkan, proqram və bəyəndiyiniz rənglər, şəkillər.'],
       ['Hazırlayırıq', 'Dizayn sizin üçün hazırlanır, hər detalı birlikdə düzəldirik.'],
@@ -39,22 +30,13 @@ const TEXT = {
     workTitle: 'Наши приглашения',
     workSub: 'Все они настоящие: откройте и посмотрите так, как увидит гость.',
     open: 'Открыть приглашение',
-    inTitle: 'В каждом приглашении',
+    customTitle: 'Полностью индивидуально',
+    customText: 'Каждое приглашение создаётся отдельно для вас. Добавим всё, что пожелаете.',
     howTitle: 'Как это работает',
     contactTitle: 'Хотите своё приглашение?',
     contactSub: 'Напишите дату, место и стиль, который вам нравится, остальное сделаем мы.',
     waText: 'Здравствуйте! Хочу заказать свадебное приглашение.',
     tags: { video: 'Видео-открытие', music: 'Музыка', curtain: 'Занавес', doves: 'Голуби', rsvp: 'Подтверждение', photos: 'Фото и видео' },
-    features: [
-      ['Личная ссылка', 'Каждого гостя встречает его имя.'],
-      ['Обратный отсчёт', 'Дни, часы и минуты до свадьбы.'],
-      ['Календарь', 'День свадьбы отмечен в календаре.'],
-      ['Карта', 'Место и маршрут в одно касание.'],
-      ['Программа', 'Весь вечер по часам.'],
-      ['Музыка', 'Ваша песня звучит фоном.'],
-      ['Подтверждение', 'Гости отвечают, придут ли они.'],
-      ['Несколько языков', 'Азербайджанский, русский, турецкий.'],
-    ],
     steps: [
       ['Вы пишете', 'Дата, место, программа и цвета или фото, которые вам нравятся.'],
       ['Мы создаём', 'Дизайн создаётся для вас, каждую деталь доводим вместе.'],
@@ -84,7 +66,6 @@ function render(lang) {
         </div>
       </a>
     </li>`).join('');
-  $('#features').innerHTML = T.features.map(([h, p]) => `<li><h3>${h}</h3><p>${p}</p></li>`).join('');
   $('#steps').innerHTML = T.steps.map(([h, p]) => `<li><h3>${h}</h3><p>${p}</p></li>`).join('');
 
   const wa = CONFIG.whatsapp.replace(/\D/g, '');
